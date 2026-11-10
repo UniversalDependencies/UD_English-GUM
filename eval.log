@@ -1,10 +1,10 @@
 Running the following version of UD tools:
-commit b39dc4111bb13658bc0c204b48bb78b492e45d2b
+commit 59781c63b5b1c2ba74cd2b965d93f371e1c9d36a
 Author: Dan Zeman <zeman@ufal.mff.cuni.cz>
-Date:   Tue May 5 17:01:41 2026 +0200
+Date:   Tue Nov 10 13:08:27 2026 +0100
 Evaluating the following revision of UD_English-GUM:
-commit 4be9794272f42acffcf42dece368c6aea8e4b753
-Merge: 4bf933f b58e74b
+commit 9a7768468d346b78e75fc7a88fed6f62de1e26b1
+Merge: 1fe6355 e92f501
 Author: Dan Zeman <zeman@ufal.mff.cuni.cz>
 CoNLL-U data file regular expression = '(.+)-ud-(train|dev|test)\.conllu'
 Language-treebank code (from CoNLL-U file name) = 'en_gum'
@@ -19,51 +19,51 @@ Split: Found at least 10000 test words.
 Lemmas: source of annotation (from README) factor is 1.
 Universal POS tags: 17 out of 17 found in the corpus.
 Universal POS tags: source of annotation (from README) factor is 0.8.
-Features: 174431 out of 256739 total words have one or more features.
+Features: 174068 out of 256739 total words have one or more features.
 Features: source of annotation (from README) factor is 0.8.
 Universal relations: 36 out of 37 found in the corpus.
 Universal relations: source of annotation (from README) factor is 1.
 Genres: found 12 out of 18 known.
 /net/work/people/zeman/unidep/tools/validate.py --lang en --max-err=10 UD_English-GUM/en_gum-ud-dev.conllu
-[Line 93 Sent GUM_academic_exposure-3]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 191 Sent GUM_academic_exposure-6]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
-[Line 209 Sent GUM_academic_exposure-7]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
-[Line 338 Sent GUM_academic_exposure-8]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
-[Line 356 Sent GUM_academic_exposure-9]: [L3 WARNING verbform-fin-without-mood] Finite verb 'might' lacks the 'Mood' feature
-[Line 899 Sent GUM_academic_exposure-20]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
-[Line 946 Sent GUM_academic_exposure-21]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
-[Line 1091 Sent GUM_academic_exposure-24]: [L3 WARNING verbform-fin-without-mood] Finite verb 'might' lacks the 'Mood' feature
-[Line 1597 Sent GUM_academic_librarians-14]: [L3 WARNING verbform-fin-without-mood] Finite verb 'should' lacks the 'Mood' feature
-[Line 1617 Sent GUM_academic_librarians-14]: [L3 WARNING verbform-fin-without-mood] Finite verb 'could' lacks the 'Mood' feature
+[Line 97 Sent GUM_academic_exposure-3]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 195 Sent GUM_academic_exposure-6]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
+[Line 213 Sent GUM_academic_exposure-7]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
+[Line 342 Sent GUM_academic_exposure-8]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
+[Line 360 Sent GUM_academic_exposure-9]: [L3 WARNING verbform-fin-without-mood] Finite verb 'might' lacks the 'Mood' feature
+[Line 903 Sent GUM_academic_exposure-20]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
+[Line 950 Sent GUM_academic_exposure-21]: [L3 WARNING verbform-fin-without-mood] Finite verb 'may' lacks the 'Mood' feature
+[Line 1095 Sent GUM_academic_exposure-24]: [L3 WARNING verbform-fin-without-mood] Finite verb 'might' lacks the 'Mood' feature
+[Line 1605 Sent GUM_academic_librarians-14]: [L3 WARNING verbform-fin-without-mood] Finite verb 'should' lacks the 'Mood' feature
+[Line 1625 Sent GUM_academic_librarians-14]: [L3 WARNING verbform-fin-without-mood] Finite verb 'could' lacks the 'Mood' feature
 ...suppressing further messages regarding WARNING/MORPHO
 Warnings: 311
 *** PASSED ***
 /net/work/people/zeman/unidep/tools/validate.py --lang en --max-err=10 UD_English-GUM/en_gum-ud-test.conllu
-[Line 224 Sent GUM_academic_discrimination-10]: [L3 WARNING verbform-fin-without-mood] Finite verb 'should' lacks the 'Mood' feature
-[Line 864 Sent GUM_academic_discrimination-36]: [L3 WARNING verbform-fin-without-mood] Finite verb 'would' lacks the 'Mood' feature
-[Line 1430 Sent GUM_academic_discrimination-54]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 1540 Sent GUM_academic_eegimaa-4]: [L3 WARNING verbform-fin-without-mood] Finite verb 'will' lacks the 'Mood' feature
-[Line 1914 Sent GUM_academic_eegimaa-14]: [L3 WARNING verbform-fin-without-mood] Finite verb 'will' lacks the 'Mood' feature
-[Line 4837 Sent GUM_conversation_lambada-4]: [L3 WARNING verbform-fin-without-mood] Finite verb 'would' lacks the 'Mood' feature
-[Line 4867 Sent GUM_conversation_lambada-5]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 4981 Sent GUM_conversation_lambada-12]: [L3 WARNING verbform-fin-without-mood] Finite verb ''ll' lacks the 'Mood' feature
-[Line 5049 Sent GUM_conversation_lambada-16]: [L3 WARNING verbform-fin-without-mood] Finite verb 'could' lacks the 'Mood' feature
-[Line 5106 Sent GUM_conversation_lambada-18]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 228 Sent GUM_academic_discrimination-10]: [L3 WARNING verbform-fin-without-mood] Finite verb 'should' lacks the 'Mood' feature
+[Line 868 Sent GUM_academic_discrimination-36]: [L3 WARNING verbform-fin-without-mood] Finite verb 'would' lacks the 'Mood' feature
+[Line 1434 Sent GUM_academic_discrimination-54]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 1548 Sent GUM_academic_eegimaa-4]: [L3 WARNING verbform-fin-without-mood] Finite verb 'will' lacks the 'Mood' feature
+[Line 1922 Sent GUM_academic_eegimaa-14]: [L3 WARNING verbform-fin-without-mood] Finite verb 'will' lacks the 'Mood' feature
+[Line 4857 Sent GUM_conversation_lambada-4]: [L3 WARNING verbform-fin-without-mood] Finite verb 'would' lacks the 'Mood' feature
+[Line 4887 Sent GUM_conversation_lambada-5]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 5001 Sent GUM_conversation_lambada-12]: [L3 WARNING verbform-fin-without-mood] Finite verb ''ll' lacks the 'Mood' feature
+[Line 5069 Sent GUM_conversation_lambada-16]: [L3 WARNING verbform-fin-without-mood] Finite verb 'could' lacks the 'Mood' feature
+[Line 5126 Sent GUM_conversation_lambada-18]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
 ...suppressing further messages regarding WARNING/MORPHO
 Warnings: 318
 *** PASSED ***
 /net/work/people/zeman/unidep/tools/validate.py --lang en --max-err=10 UD_English-GUM/en_gum-ud-train.conllu
-[Line 214 Sent GUM_academic_art-11]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 394 Sent GUM_academic_art-17]: [L3 WARNING verbform-fin-without-mood] Finite verb 'will' lacks the 'Mood' feature
-[Line 873 Sent GUM_academic_art-27]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 1078 Sent GUM_academic_census-4]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 1146 Sent GUM_academic_census-5]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 1178 Sent GUM_academic_census-6]: [L3 WARNING fixed-gap] Gaps in fixed expression [19, 23] 'due * * * to'
-[Line 1236 Sent GUM_academic_census-7]: [L3 WARNING verbform-fin-without-mood] Finite verb 'might' lacks the 'Mood' feature
-[Line 1702 Sent GUM_academic_census-20]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 1747 Sent GUM_academic_census-21]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 1783 Sent GUM_academic_census-22]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
-[Line 1811 Sent GUM_academic_census-23]: [L3 WARNING verbform-fin-without-mood] Finite verb 'will' lacks the 'Mood' feature
+[Line 218 Sent GUM_academic_art-11]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 398 Sent GUM_academic_art-17]: [L3 WARNING verbform-fin-without-mood] Finite verb 'will' lacks the 'Mood' feature
+[Line 877 Sent GUM_academic_art-27]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 1086 Sent GUM_academic_census-4]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 1154 Sent GUM_academic_census-5]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 1186 Sent GUM_academic_census-6]: [L3 WARNING fixed-gap] Gaps in fixed expression [19, 23] 'due * * * to'
+[Line 1244 Sent GUM_academic_census-7]: [L3 WARNING verbform-fin-without-mood] Finite verb 'might' lacks the 'Mood' feature
+[Line 1710 Sent GUM_academic_census-20]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 1755 Sent GUM_academic_census-21]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 1791 Sent GUM_academic_census-22]: [L3 WARNING verbform-fin-without-mood] Finite verb 'can' lacks the 'Mood' feature
+[Line 1819 Sent GUM_academic_census-23]: [L3 WARNING verbform-fin-without-mood] Finite verb 'will' lacks the 'Mood' feature
 ...suppressing further messages regarding WARNING/MORPHO
 Warnings: 2326
 *** PASSED ***
